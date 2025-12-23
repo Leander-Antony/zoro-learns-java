@@ -1,3 +1,4 @@
+package patterns;
 /*
 Python equivalent:
 
